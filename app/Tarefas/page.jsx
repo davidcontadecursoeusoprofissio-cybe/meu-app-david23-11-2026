@@ -61,6 +61,8 @@ export default function Tarefas(){
          </div>
          <div>
             <p>state : {OBj.nome}</p>
+            <p>state : {OBj.idade}</p>
+            <p>state : {OBj.nascimento}</p>
             <button onClick={trocarOBJ}>trocar</button>
          </div>
          
