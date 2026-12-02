@@ -17,7 +17,7 @@ export default function Tarefas(){
 
   
     return(
-        <div className="bg-gray-200 w-85 h-60  ms-100 mt-20 rounded-md">
+        <div className="bg-gray-200 w-85 h-60  ms-100 mt-20 rounded-md ">
             <h1 className="text-[20px] font-bold">📝Minhas Tarefas</h1>
             <p className="ms-2">0 tarefas pendentes</p>
                 <div>
@@ -32,15 +32,18 @@ export default function Tarefas(){
                     
                 </ul>
             </nav>
-            <p className="text-gray-400 ms-2 mt-4">Nenhuma tarefa por aqui</p>
+            
         </>
         </div>
-        <h1>Tarefas para fazer:{tarefa}</h1>
+   
         <ul>
             {
                tarefas.map((tarefa,index)=>(
+                <div className="bg-gray-400 h-18 w-80 mt-4 ms-2 overflow-auto">
 
                     <li key={index}>{tarefa}</li>
+
+                </div>
 
 
                ))
