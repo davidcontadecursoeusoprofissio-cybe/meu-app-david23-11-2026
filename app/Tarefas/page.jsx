@@ -1,4 +1,27 @@
+"use client" 
+
+import { useState } from "react"
+
 export default function Tarefas(){
+    const nome = "Gabriel"
+
+    const pessoa = {
+        nome: "Gabriel",
+        idade: 27,
+        dataNasci: "21-04-1999"
+    }
+    function trocarNome(){
+        setNome2("Bruno")
+    }
+    function trocarIdade(){
+        setIdade2(400)
+    }
+    function trocarOBJ(){
+        setOBJ({...OBj , nome:"David", idade:25, nascimento:"04-07-2001"})
+    }
+    const [nome2, setNome2] = useState("Michel")
+    const [idade2, setIdade2] = useState(27)
+    const [OBj, setOBJ] = useState({nome:"Gabriel",idade:27,dataNasci:"21-04-1999"})
     return(
         <div className="bg-gray-200 w-85 h-60  ms-100 mt-20 rounded-md">
             <h1 className="text-[20px] font-bold">📝Minhas Tarefas</h1>
@@ -19,6 +42,28 @@ export default function Tarefas(){
         </>
         </div>
          <button className="text-red-500 rounded-md ms-60 mt-8 cursor-pointer">exluir tarefas</button>
+         <div>
+            <h1>Dados Pessoas</h1>
+            <p>Nome:{nome}</p>
+
+            <h1>Dados Pessoas Objetos</h1>
+            <p>nome:{pessoa.nome}</p>
+            <p>idade:{pessoa.idade}</p>
+            <p>data de nascimento:{pessoa.dataNasci}</p>
+
+            <p> nome  dentro do state: {nome2}</p>
+
+            <button onClick={trocarNome}>Alterar nome</button>
+
+              <p> idade atual:{idade2}</p>
+            <button onClick={trocarIdade}> Alterar Idade </button>
+           
+         </div>
+         <div>
+            <p>state : {OBj.nome}</p>
+            <button onClick={trocarOBJ}>trocar</button>
+         </div>
+         
         </div>
     )
 }
