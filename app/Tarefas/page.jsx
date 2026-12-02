@@ -21,7 +21,7 @@ export default function Tarefas(){
     }
     const [nome2, setNome2] = useState("Michel")
     const [idade2, setIdade2] = useState(27)
-    const [OBj, setOBJ] = useState({nome:"Gabriel",idade:27,dataNasci:"21-04-1999"})
+    const [OBj, setOBJ] = useState({nome:"Gabriel",idade:27,nascimento:"21-04-1999"})
     return(
         <div className="bg-gray-200 w-85 h-60  ms-100 mt-20 rounded-md">
             <h1 className="text-[20px] font-bold">📝Minhas Tarefas</h1>
