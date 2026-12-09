@@ -11,3 +11,7 @@ generator client {
 datasource db {
   provider = "sqlite"
 }
+model Tarefa {
+  id Int @id @default(autoincrement())
+  titulo String
+}
